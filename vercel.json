@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/schedules/khutbah-push",
+      "schedule": "0 9 * * 2"
+    },
+    {
+      "path": "/api/schedules/fasting-reminder",
+      "schedule": "0 16 * * 0,3"
+    },
+    {
+      "path": "/api/schedules/inactivity-audit",
+      "schedule": "0 2 * * *"
+    }
+  ]
+}
