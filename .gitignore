@@ -1,5 +1,6 @@
 # dependencies
 /node_modules
+node_modules/
 /.pnp
 .pnp.js
 .yarn/install-state.gz
@@ -9,6 +10,7 @@
 
 # next.js
 /.next/
+.next/
 /out/
 
 # production
@@ -24,17 +26,16 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files & secrets
-.env
-.env*.local
-.env.*
+.env*
 !.env.example
-.dev.vars
-.dev.vars.*
+.dev.vars*
 *.local
 
 # cloudflare & vercel build artifacts
 .vercel
+.wrangler/
 .wrangler
+.open-next/
 .open-next
 wrangler.toml.bak
 
